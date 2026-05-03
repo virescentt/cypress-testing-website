@@ -2,10 +2,10 @@ module.exports = {
   projectId: '4b7344',
   allowCypressEnv: false,
   env: {
-    TextToFind: "cypress.io"
+    TextToFind: 'cypress.io',
   },
   expose: {
-    TextToFindExp: "cypress.io"
+    TextToFindExp: 'cypress.io',
   },
   e2e: {
     baseUrl: 'http://localhost:8080',
